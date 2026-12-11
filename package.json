@@ -33,7 +33,7 @@
     "esbuild": "^0.28.1",
     "node-fetch": "^2.6.0",
     "rimraf": "^4.4.1",
-    "tar": "^7.5.7",
+    "tar": "^8.0.2",
     "tunnel": "^0.0.6",
     "typescript": "^5.0.3",
     "unzipper": "^0.12.4",
